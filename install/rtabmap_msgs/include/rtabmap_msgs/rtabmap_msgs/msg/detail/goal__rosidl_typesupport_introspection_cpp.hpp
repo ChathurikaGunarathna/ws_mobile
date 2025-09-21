@@ -1,0 +1,1 @@
+/home/ubuntu/ws_mobile/build/rtabmap_msgs/rosidl_typesupport_introspection_cpp/rtabmap_msgs/msg/detail/goal__rosidl_typesupport_introspection_cpp.hpp

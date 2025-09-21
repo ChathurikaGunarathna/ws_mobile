@@ -1,0 +1,1 @@
+/home/ubuntu/ws_mobile/src/mobile_robot/launch/ros2_control.launch.py

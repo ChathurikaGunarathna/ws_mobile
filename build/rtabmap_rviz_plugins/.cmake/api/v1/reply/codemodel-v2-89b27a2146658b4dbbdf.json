@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-af9de5dc06361dc9dc39.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rtabmap_rviz_plugins",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "rtabmap_rviz_plugins::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rtabmap_rviz_plugins-7429951e76960102be9d.json",
+					"name" : "rtabmap_rviz_plugins",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rtabmap_rviz_plugins_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rtabmap_rviz_plugins_autogen-c1cbfe8995872ec3ccf4.json",
+					"name" : "rtabmap_rviz_plugins_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rtabmap_rviz_plugins_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rtabmap_rviz_plugins_uninstall-288f0615192cbfc1eb2b.json",
+					"name" : "rtabmap_rviz_plugins_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-06abc096741c7bb9e768.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ubuntu/ws_mobile/build/rtabmap_rviz_plugins",
+		"source" : "/home/ubuntu/ws_mobile/src/rtabmap_ros/rtabmap_rviz_plugins"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

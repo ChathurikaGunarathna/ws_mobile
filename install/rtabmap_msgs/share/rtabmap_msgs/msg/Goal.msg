@@ -1,0 +1,1 @@
+/home/ubuntu/ws_mobile/src/rtabmap_ros/rtabmap_msgs/msg/Goal.msg

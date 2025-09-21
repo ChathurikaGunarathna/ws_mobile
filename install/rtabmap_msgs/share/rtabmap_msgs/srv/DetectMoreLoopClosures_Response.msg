@@ -1,0 +1,1 @@
+/home/ubuntu/ws_mobile/build/rtabmap_msgs/rosidl_cmake/srv/DetectMoreLoopClosures_Response.msg

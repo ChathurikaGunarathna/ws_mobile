@@ -1,0 +1,1 @@
+/home/ubuntu/ws_mobile/build/rtabmap_msgs/rosidl_cmake/srv/SetGoal_Request.msg

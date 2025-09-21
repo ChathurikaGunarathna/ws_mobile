@@ -1,0 +1,1 @@
+/home/ubuntu/ws_mobile/build/rtabmap_msgs/ament_cmake_core/rtabmap_msgsConfig.cmake
